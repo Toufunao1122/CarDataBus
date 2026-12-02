@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CarDataBus</string>
+
+    <!-- 按钮 -->
+    <string name="action_bind">绑定服务</string>
+    <string name="action_unbind">解绑服务</string>
+
+    <!-- 状态提示 -->
+    <string name="status_idle">点击「绑定服务」开始，本进程 pid=%1$d</string>
+    <string name="status_binding">正在绑定…</string>
+    <string name="status_already_bound">已经绑定，无需重复绑定</string>
+    <string name="status_bind_failed">bindService 返回 false，检查 core 是否已安装</string>
+    <string name="status_not_bound">当前未绑定，无法解绑</string>
+    <string name="status_unbound">已解绑</string>
+    <string name="status_disconnected">服务端连接已断开</string>
+
+    <!-- 结果与跨进程判定 -->
+    <string name="result_format">server tag: %1$s\nserver pid: %2$d\nclient pid: %3$d\n%4$s</string>
+    <string name="verdict_cross_process">✅ 真跨进程</string>
+    <string name="verdict_same_process">❌ 同进程，有问题</string>
+    <string name="error_format">调用失败：%1$s</string>
+</resources>

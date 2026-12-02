@@ -1,0 +1,26 @@
+=== 采集时间 ===
+Tue Dec  1 18:56:35 CST 2026
+
+=== 1. 设备 ===
+List of devices attached
+emulator-5554	device
+
+
+=== 2. 包安装 ===
+package:com.chenzy.cardatabus.core
+package:com.chenzy.cardatabus.app
+
+=== 3. 冷启动 app（清栈）===
+Starting: Intent { cmp=com.chenzy.cardatabus.app/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: com.chenzy.cardatabus.app/.MainActivity
+TotalTime: 1089
+WaitTime: 1094
+
+=== 4. 进程隔离（核心证据）===
+10354 com.chenzy.cardatabus.app
+10393 sh -c ps -A -o PID,ARGS | grep cardatabus
+10396 grep cardatabus
+
+=== 5. ConnectionRecord（跨包绑定证据）===

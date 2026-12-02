@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 服务端没有启动界面，只对外暴露可绑定的 Service -->
+    <!-- :core 没有 res/ 目录，label 直接用字面量，避免多建一套资源 -->
+    <application android:label="CarDataBus Core">
+
+        <service
+            android:name=".CarDataBusService"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.chenzy.cardatabus.core.BIND" />
+            </intent-filter>
+        </service>
+
+    </application>
+
+</manifest>

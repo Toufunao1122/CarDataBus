@@ -5,6 +5,11 @@
     <!-- 按钮 -->
     <string name="action_bind">绑定服务</string>
     <string name="action_unbind">解绑服务</string>
+    <string name="action_flood">洪泛实验</string>
+    <string name="action_big">大包实验</string>
+    <string name="action_register">注册回调</string>
+    <string name="action_unregister">注销回调</string>
+    <string name="action_clear">清空日志</string>
 
     <!-- 状态提示 -->
     <string name="status_idle">点击「绑定服务」开始，本进程 pid=%1$d</string>
@@ -14,10 +19,29 @@
     <string name="status_not_bound">当前未绑定，无法解绑</string>
     <string name="status_unbound">已解绑</string>
     <string name="status_disconnected">服务端连接已断开</string>
+    <string name="status_not_connected">请先绑定服务</string>
 
     <!-- 结果与跨进程判定 -->
     <string name="result_format">server tag: %1$s\nserver pid: %2$d\nclient pid: %3$d\n%4$s</string>
     <string name="verdict_cross_process">✅ 真跨进程</string>
     <string name="verdict_same_process">❌ 同进程，有问题</string>
     <string name="error_format">调用失败：%1$s</string>
+
+    <!-- 实验日志 -->
+    <string name="log_append">%1$s\n%2$s</string>
+    <string name="flood_start">\n=== 洪泛开始：%1$d 次，服务端延迟 %2$d ms ===</string>
+    <string name="flood_end">洪泛结束：耗时 %1$d ms，服务端累计处理 %2$d 次（本次 %3$d 次）</string>
+    <string name="flood_slow_hint">⚠️ 耗时异常：客户端被 binder 异步缓冲拖住了</string>
+    <string name="flood_fast_hint">耗时正常：缓冲没被打满，客户端发完就返回</string>
+    <string name="big_start">\n=== 大包实验：单次发送 %1$d 字节 ===</string>
+    <string name="big_ok">✅ 成功，回程 %1$d 字节</string>
+    <string name="big_fail">❌ 失败：%1$s</string>
+    <string name="callback_registered">已注册回调，等待服务端推送（每 500ms 一次）</string>
+    <string name="callback_unregistered">已注销回调</string>
+    <string name="callback_tick">[回调] seq=%1$d payload=%2$s（binder 线程：%3$s）</string>
+    <string name="callback_tick_count">共收到 %1$d 次回调</string>
+
+    <!-- S2 实验二：大包结果 -->
+    <string name="big_result_ok">大包 %1$d KB 发送成功，回显 %2$d KB</string>
+    <string name="big_result_fail">大包 %1$d KB 被拒：%2$s</string>
 </resources>
